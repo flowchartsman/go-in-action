@@ -45,7 +45,7 @@ func main() {
 
 	// Adding capacity to the slice seems to work, but the final value is
 	// missing, since the local slice retains its length
-	slice = make([]int, 0, 4)
+	slice = make([]int, 3, 4)
 	slice[0] = 1
 	slice[1] = 2
 	slice[2] = 3
